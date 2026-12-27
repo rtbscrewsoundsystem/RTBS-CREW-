@@ -1631,6 +1631,86 @@ footer {
     background: #00FF00;
 }
 
+/* --- MEJORAS DE INTERFAZ DE USUARIO (UI) --- */
+/* Scroll suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Título de la sección INICIO con más presencia */
+#inicio h2 {
+    text-align: center;
+    color: #00FF00;
+    text-shadow: 0 0 10px #00FF00, 0 0 20px #00FF00;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+/* Cuadros de la descripción con más aire y sombra */
+#inicio .descripcion p {
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.15);
+    transition: all 0.3s;
+}
+
+#inicio .descripcion p:hover {
+    box-shadow: 0 0 18px rgba(0, 255, 0, 0.35);
+    transform: translateX(3px);
+}
+
+/* Botón de explorar música con mejor aspecto */
+#inicio .bandcamp-link {
+    padding: 14px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+}
+
+#inicio .bandcamp-link:hover {
+    box-shadow: 0 0 25px rgba(0, 255, 0, 0.8);
+    transform: scale(1.02);
+}
+
+/* Sección REDES con mejor presentación */
+#redes {
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.25);
+}
+
+#redes h2 {
+    text-align: center;
+    color: #00FF00;
+    text-shadow: 0 0 10px #00FF00, 0 0 20px #00FF00;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+#redes .redes {
+    gap: 25px;
+}
+
+#redes .redes a {
+    padding: 10px;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+#redes .redes a:hover {
+    transform: scale(1.25) translateY(-3px);
+    filter: drop-shadow(0 0 10px #00FF00);
+}
+
+#redes .redes img {
+    width: 55px;
+    filter: drop-shadow(0 0 8px #00FF00);
+}
+
+/* Separación entre secciones */
+.main > div {
+    margin-bottom: 30px;
+}
 </style>
 </head>
 <body>
@@ -1714,7 +1794,7 @@ footer {
 
 </div>
 
-<footer>© 2025 RTBS CREW - ☢️ SONIDO LIBRE Y SUCIO ☢️<p>RTBS CREW 2025 — Todos los derechos reservados.</p>
+<footer>© 2027 RTBS CREW - ☢️ SONIDO LIBRE Y SUCIO ☢️<p>RTBS CREW 2027 — Todos los derechos reservados.</p>
 </footer>
 
 <script>

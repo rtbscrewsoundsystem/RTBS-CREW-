@@ -3,9 +3,9 @@
 <head> 
     <meta charset="UTF-8">
     
-    <title>RTBS CREW | Redes Sociales | Instagram, TikTok, YouTube | Hardtek & Schranz ☢️</title>
-    <meta name="description" content="Todas las redes sociales de RTBS CREW. Síguenos en Instagram, TikTok, YouTube, SoundCloud, Spotify y más plataformas.">
-    <meta name="keywords" content="RTBS CREW, DJ FLUGEL RTBS CREW, Hardtek, Tekno, Free Party, Soundsystem, Schranz, Rave, Redes Sociales, Instagram, TikTok">
+    <title>RTBS CREW | INICIO | Hardtek & Schranz ☢️</title>
+    <meta name="description" content="RTBS CREW - Sonido Libre y Sucio. Free Party, Soundsystem, Hardtek y Schranz underground. Bienvenidos a la zona cero.">
+    <meta name="keywords" content="RTBS CREW, DJ FLUGEL RTBS CREW, Hardtek, Tekno, Free Party, Soundsystem, Schranz, Rave, Altavoces Artesanales">
     <meta name="author" content="RTBS CREW">
     <meta name="robots" content="index, follow">
 
@@ -16,16 +16,16 @@
     <meta name="mobile-web-app-capable" content="yes">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="RTBS CREW ☢️ Redes Sociales">
-    <meta property="og:description" content="☢️ Síguenos en todas las redes sociales.">
+    <meta property="og:title" content="RTBS CREW ☢️ INICIO - Sonido Libre y Sucio">
+    <meta property="og:description" content="☢️ RTBS CREW SOUNDSYSTEM ☢️ Bienvenidos a la zona cero. Hardtek, Schranz, Tekno y Soundsystem.">
     <meta property="og:image" content="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/Proyecto_29.png">
-    <meta property="og:url" content="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/redes.html">
+    <meta property="og:url" content="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="RTBS CREW ☢️ Redes Sociales">
-    <meta name="twitter:description" content="Instagram, TikTok, YouTube y más.">
+    <meta name="twitter:title" content="RTBS CREW ☢️ INICIO">
+    <meta name="twitter:description" content="Hardtek, SCHRANZ, Tekno y Sonido Artesanal. ☢️ UNDERGROUND FREEPARTY ☢️.">
     <meta name="twitter:image" content="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/Proyecto_29.png">
 
-    <link rel="canonical" href="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/redes.html">
+    <link rel="canonical" href="https://rtbscrewsoundsystem.github.io/RTBS-CREW-/">
     <link rel="preload" as="image" href="Proyecto_29.png">
 
 <style>
@@ -288,7 +288,7 @@ nav a:first-child {
     position: relative;
 }
 
-/* --- Transición de disco vinilo (se mantiene pero no se usa) --- */
+/* --- Transición de disco vinilo (la dejamos pero no se usa) --- */
 #transition-overlay {
     position: fixed;
     top: 0;
@@ -322,14 +322,166 @@ nav a:first-child {
     to { transform: rotate(360deg); }
 }
 
-/* --- Sección INICIO (oculta por defecto) --- */
+/* --- Sección INICIO --- */
 #inicio {
-    display: none;
+    background: rgba(0, 20, 0, 0.7);
+    border: 2px solid #00FF00;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px #00FF00;
+    position: relative;
+    overflow: hidden;
 }
 
-/* --- Sección REDES SOCIALES (visible) --- */
-#redes {
+#inicio:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="none" stroke="rgb(0,80,0)" stroke-width="1"/></svg>');
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.descripcion {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+    color: #CCFFCC;
+    text-shadow: 0 0 5px #00AA00;
+}
+
+.descripcion p {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-left: 3px solid #00FF00;
+    background: rgba(0, 40, 0, 0.3);
+}
+    /* --- RESPONSIVE MENU --- */
+
+/* 1. Escondemos el botón en PC */
+.mobile-menu-btn {
+    display: none;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1001;
+    cursor: pointer;
+    background: #00FF00;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.mobile-menu-btn span {
     display: block;
+    width: 25px;
+    height: 3px;
+    background: black;
+    margin: 5px 0;
+}
+
+/* 2. CONFIGURACIÓN PARA MÓVILES (Pantallas menores a 768px) */
+@media (max-width: 768px) {
+    .mobile-menu-btn {
+        display: block; /* Aparecen las 3 líneas */
+    }
+
+    nav {
+        left: -100%; /* Escondemos el menú a la izquierda fuera de la pantalla */
+        width: 250px;
+        transition: 0.4s;
+        background: rgba(0, 0, 0, 0.95) !important;
+        z-index: 1000;
+    }
+
+    /* Clase para mostrar el menú cuando hagamos clic */
+    nav.active {
+        left: 0;
+    }
+
+    /* Ajustamos el contenido principal para que no deje hueco a la izquierda en móvil */
+    .main {
+        margin-left: 0 !important;
+        padding: 15px !important;
+    }
+}
+
+/* 3. CONFIGURACIÓN PARA PC (Menú fijo) */
+@media (min-width: 769px) {
+    nav {
+        left: 0;
+        width: 220px;
+        position: fixed;
+    }
+    .main {
+        margin-left: 240px; /* Deja espacio para el menú lateral */
+    }
+}
+    
+/* --- MODO CLARO MEJORADO (SIN DISTORSIÓN) --- */
+
+/* Cuando el modo claro está activo, cambiamos los colores base sin usar filtros globales */
+body.light-mode {
+    background-color: #e0e0e0 !important; /* Gris muy claro tipo Windows */
+    color: #000 !important; /* Texto negro para contraste */
+}
+
+/* Ajustamos la capa de fondo para que se aclare pero no se invierta */
+body.light-mode .overlay {
+    background: rgba(255, 255, 255, 0.85) !important; /* Capa blanca semi-transparente */
+}
+
+/* Ajustamos las cajas de contenido */
+body.light-mode #inicio, 
+body.light-mode .seccion, 
+body.light-mode .lanzamiento-detalle,
+body.light-mode .vinyl-item,
+body.light-mode .video-item {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border-color: #0000FF !important; /* Bordes azules para que resalten */
+    box-shadow: 5px 5px 0px #888 !important;
+    color: #000 !important;
+}
+
+/* Ajustamos los textos para que sean legibles en blanco */
+body.light-mode .descripcion p, 
+body.light-mode .vinyl-title,
+body.light-mode .video-title,
+body.light-mode footer {
+    color: #000 !important;
+    text-shadow: none !important; /* Quitamos sombras brillantes que molestan en modo claro */
+}
+
+/* El menú lateral en modo claro */
+body.light-mode nav {
+    background: #f0f0f0 !important;
+    border-right: 3px solid #0000FF !important;
+}
+
+body.light-mode nav a {
+    color: #000 !important;
+    text-shadow: none !important;
+    border-bottom: 1px solid #ccc !important;
+}
+
+body.light-mode nav a:hover {
+    background: #0000FF !important;
+    color: #fff !important;
+}
+
+     /* Añade #visualizer-section a tu regla de letras verdes */
+#visualizer-section p, 
+#visualizer-section strong {
+    color: #00FF00 !important;
+    text-shadow: -2px -2px 0 #0000FF, 2px -2px 0 #0000FF, -2px 2px 0 #0000FF, 2px 2px 0 #0000FF !important;
+}
+    
+/* --- Sección NUESTRA MÚSICA (oculta por defecto) --- */
+#musica {
+    display: none;
 }
 
     /* --- Estilos para páginas detalladas de lanzamientos --- */
@@ -1052,7 +1204,71 @@ h1 span {
     filter: drop-shadow(2px 2px 0px #000);
 }
 
-/* --- Sección REDES SOCIALES --- */
+/* --- Sección VÍDEOS VISUALES --- */
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.video-item {
+    background: linear-gradient(to bottom, #111, #002200);
+    border: 2px solid #00FF00;
+    border-radius: 10px;
+    padding: 15px;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.video-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00FF00;
+    border-color: #FFFF00;
+}
+
+.video-item:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #00FF00, #FFFF00, #FF0000);
+}
+
+.video-title {
+    font-size: 16px;
+    color: #FFFF00;
+    margin: 10px 0;
+    text-shadow: 0 0 5px #FFFF00;
+    text-align: center;
+}
+
+.video-player {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #00AA00;
+}
+
+/* --- Otras secciones --- */
+.seccion {
+    display: none;
+    background: rgba(0, 20, 0, 0.7);
+    border: 2px solid #00FF00;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+iframe {
+    margin-top:20px; 
+    border:2px solid #00FF00;
+    border-radius: 5px;
+}
+
+/* Redes Sociales */
 .redes { 
     display: flex;
     justify-content: center;
@@ -1071,17 +1287,6 @@ h1 span {
     width:60px; 
     margin:5px; 
     filter: drop-shadow(0 0 5px #00FF00);
-}
-
-/* --- Otras secciones (ocultas) --- */
-.seccion {
-    display: none;
-}
-
-iframe {
-    margin-top:20px; 
-    border:2px solid #00FF00;
-    border-radius: 5px;
 }
 
 /* Comentarios */
@@ -1445,7 +1650,7 @@ footer {
   </div>
 </div>
 
-<!-- Transición de disco vinilo -->
+<!-- Transición de disco vinilo (se mantiene pero no se usa) -->
 <div id="transition-overlay">
     <div class="vinyl-transition"></div>
 </div>
@@ -1453,15 +1658,16 @@ footer {
 <nav>
   <a href="#" onclick="toggleTheme()" id="theme-toggle" style="background: #00FF00; color: #000; font-weight: bold; border: 2px solid #fff; margin-bottom: 15px;">MODO CLARO 💡</a>
 
-  <a href="index.html">INICIO ☢️</a>
+  <a href="index.html" style="background: #003300; color: #FFFF00; border-left: 4px solid #FFFF00;">INICIO ☢️</a>
   <a href="musica.html">NUESTRA MÚSICA</a>
   <a href="visuales.html">MÚSICA VISUALES</a>
   <a href="visualizer.html">RTBS VISUALIZER 🚀</a>
   <a href="videos-cortos.html">VÍDEOS CORTOS 🎬</a>
-  <a href="redes.html" style="background: #003300; color: #FFFF00; border-left: 4px solid #FFFF00;">REDES SOCIALES</a>
   <a href="comentarios.html">COMENTARIOS</a>
   <a href="dj-controller.html">RTBS CREW DJ CONTROLER MIX</a>
+    <a href="launchpad-rtbs.html">LAUNCHPAD RTBS BETA 🎛️</a>
   <a href="altavoces.html">NUESTROS ALTAVOCES</a>
+ <a href="donativos.html">DONATIVOS 🎁</a>
 </nav>
 
 <div class="main">
@@ -1472,7 +1678,24 @@ footer {
     </a>
   </h1>
 
-  <!-- SOLO LA SECCIÓN REDES SOCIALES -->
+  <!-- SECCIÓN INICIO -->
+  <div id="inicio" style="display:block;">
+    <h2>☢️ BIENVENIDOS A LA ZONA CERO ☢️</h2>
+    
+    <div class="descripcion">
+      <p>🎧 RTBS CREW 🎧</p>
+      
+      <p>⚠️está CREW de una sola persona amante del sonido y del movimiento rave, a sido una una forma de seguir defendiendo lo que creo que es el movimiento de verdad: libre, sucio, no la comercialización,⚠️</p>
+      
+      <p>🎧 DJ FLUGEL RTBS CREW 🎧</p>
+      
+      <p>Nacido el 31 de octubre de 2003 en Barcelona, DJ FLUGEL RTBS CREW DJ y productor independiente, Miembro y máximo difusor de RTBS CREW, su sonido es hardtek, schranz y tekno.</p>
+    </div>
+      
+    <a href="musica.html" class="bandcamp-link">▶ EXPLORAR NUESTRA MÚSICA ◀</a>
+  </div>
+
+  <!-- SECCIÓN REDES SOCIALES (INCORPORADA AQUÍ) -->
   <div id="redes" class="seccion" style="display:block;">
     <h2>📱 REDES SOCIALES 📱</h2>
     <div class="redes">
@@ -1487,6 +1710,7 @@ footer {
   </div>
 
   <!-- ELIMINADAS TODAS LAS DEMÁS SECCIONES -->
+  <!-- SOLO QUEDA EL FOOTER -->
 
 </div>
 
@@ -1499,7 +1723,7 @@ setTimeout(() => {
     document.getElementById("loader").style.display = "none"; 
 }, 2000);
 
-// ----------------- Comentarios (se mantiene por si acaso) -----------------
+// ----------------- Comentarios (se mantiene por si acaso, aunque no se usa) -----------------
 function addComment(){
   const name = document.getElementById('name').value;
   const comment = document.getElementById('comment').value;
@@ -1520,20 +1744,24 @@ function rateItem(button, type) {
     const likeBtn = container.querySelector('.like-btn');
     const dislikeBtn = container.querySelector('.dislike-btn');
     
+    // Obtener estado actual del localStorage
     const itemId = container.closest('.vinyl-item, .video-item').querySelector('.vinyl-title, .video-title').textContent;
     const storageKey = `rating_${itemId.replace(/[^a-zA-Z0-9]/g, '_')}`;
     const currentRating = JSON.parse(localStorage.getItem(storageKey) || '{"liked":false,"disliked":false}');
     
     if (type === 'like') {
         if (currentRating.liked) {
+            // Quitar like
             likeCount.textContent = parseInt(likeCount.textContent) - 1;
             currentRating.liked = false;
             likeBtn.style.opacity = '1';
         } else {
+            // Poner like
             likeCount.textContent = parseInt(likeCount.textContent) + 1;
             currentRating.liked = true;
             likeBtn.style.opacity = '0.8';
             
+            // Si tenía dislike, quitarlo
             if (currentRating.disliked) {
                 dislikeCount.textContent = parseInt(dislikeCount.textContent) - 1;
                 currentRating.disliked = false;
@@ -1542,14 +1770,17 @@ function rateItem(button, type) {
         }
     } else if (type === 'dislike') {
         if (currentRating.disliked) {
+            // Quitar dislike
             dislikeCount.textContent = parseInt(dislikeCount.textContent) - 1;
             currentRating.disliked = false;
             dislikeBtn.style.opacity = '1';
         } else {
+            // Poner dislike
             dislikeCount.textContent = parseInt(dislikeCount.textContent) + 1;
             currentRating.disliked = true;
             dislikeBtn.style.opacity = '0.8';
             
+            // Si tenía like, quitarlo
             if (currentRating.liked) {
                 likeCount.textContent = parseInt(likeCount.textContent) - 1;
                 currentRating.liked = false;
@@ -1558,9 +1789,11 @@ function rateItem(button, type) {
         }
     }
     
+    // Guardar en localStorage
     localStorage.setItem(storageKey, JSON.stringify(currentRating));
 }
 
+// Cargar ratings al iniciar la página
 document.addEventListener('DOMContentLoaded', function() {
     const ratingContainers = document.querySelectorAll('.like-dislike');
     ratingContainers.forEach(container => {
@@ -1598,6 +1831,7 @@ function toggleTheme() {
     }
 }
     
+// ----------------- Efectos de texto con fallos/glitches aleatorios -----------------
 function addTextGlitches() {
     const titles = document.querySelectorAll('h1, h2, .vinyl-title, .video-title');
     
@@ -1625,6 +1859,7 @@ function addTextGlitches() {
 
 window.addEventListener('load', addTextGlitches);
 
+// --- Función de pantalla completa para el DJ ---
 function toggleFullScreenDJ(playerId) {
   const iframe = document.getElementById(playerId);
   if (!document.fullscreenElement) {
@@ -1634,6 +1869,7 @@ function toggleFullScreenDJ(playerId) {
   }
 }
 
+// --- Mostrar/ocultar lanzamientos según DJ ---
 let djActivo = null;
 
 function toggleDJ(dj) {
@@ -1657,6 +1893,7 @@ function toggleDJ(dj) {
   }
 }
 
+// --- Sistema de páginas detalladas de lanzamientos ---
 function mostrarLanzamientoDetalle(lanzamientoId) {
     document.querySelectorAll('.lanzamiento-detalle').forEach(detalle => {
         detalle.classList.remove('active');

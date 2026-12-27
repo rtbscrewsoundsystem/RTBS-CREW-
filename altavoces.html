@@ -1503,6 +1503,61 @@ footer {
     color: #000;
     transform: translateY(-2px);
 }
+
+/* --- MEJORAS DE INTERFAZ DE USUARIO (UI) --- */
+/* Scroll suave para los anclajes del índice */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mejora de los posts: más separación y sombra suave */
+.altavoz-post-detalle {
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.15);
+}
+
+/* Títulos de proyecto con un poco más de aire */
+.resumen-titulo {
+    color: #00FF00;
+    text-shadow: 0 0 10px #00FF00;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+}
+
+.resumen-texto {
+    color: #CCFFCC;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Mejora de los botones de índice */
+.index-link {
+    box-shadow: 0 0 8px rgba(0, 255, 0, 0.3);
+}
+
+/* Mejora de las imágenes de los posts */
+.altavoz-post-detalle img,
+.altavoz-post-detalle video {
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.25);
+}
+
+/* Separación entre bloques de proyectos */
+#altavoces .altavoz-post-detalle {
+    margin-bottom: 30px;
+}
+
+/* Títulos de los posts (POST 1, POST 2...) con más presencia */
+#altavoces > div > div > div[style*="font-family: 'Arial Black'"] {
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px #00FF00;
+}
+
+/* Mejora del footer dentro de la sección */
+#altavoces .windows-xp-title {
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
 </style>
 </head>
 <body>
@@ -1535,7 +1590,6 @@ footer {
   <a href="visuales.html">MÚSICA VISUALES</a>
   <a href="visualizer.html">RTBS VISUALIZER 🚀</a>
   <a href="videos-cortos.html">VÍDEOS CORTOS 🎬</a>
-  <a href="redes.html">REDES SOCIALES</a>
   <a href="comentarios.html">COMENTARIOS</a>
   <a href="rtbs-crew-dj-controller-mix.html">RTBS CREW DJ CONTROLER MIX</a>
   <a href="altavoces.html" style="background: #003300; color: #FFFF00; border-left: 4px solid #FFFF00;">NUESTROS ALTAVOCES</a>
